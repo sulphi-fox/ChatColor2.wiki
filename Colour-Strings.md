@@ -3,7 +3,15 @@ In ChatColor, many of the features use Colour Strings to represent a player's co
 
 Colour Strings use a combination of the `&` symbol, colour identifiers such as `a`, `4`, and `%red-gradient`, and modifier identifiers such as `l`, `m`, and `k`.
 
-They are used in just about every command and config file **except** from when you are setting someone's colour, which uses a different approach. See the **Main Command Usage** page (coming soon) for more information on that.
+# Where are they Used?
+They are used in `/chatcolor custom add`, `/chatcolor group add`, and `/chatcolor set default-color`.
+
+Additionally, they are saved to the config files for these commands, as well as player config files if you are using them.
+
+If you want to use colour codes in your message directly without setting your chat colour, then you need to use them in chat, like so:<br>
+`&a&lHello World!`
+
+**Note:** Using rainbows & gradients is not supported directly in chat messages at the moment.
 
 # Types of Colours
 The five types of colours in ChatColor are as follows:
