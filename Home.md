@@ -13,6 +13,7 @@ Please note that this Wiki is very much a work in progress and is not currently 
 * Change the colour of your players' chat message to over **16 million** different possibilities
 * Supporting legacy, hex, rainbow, and gradient colours, giving you maximum customisability
 * All modifiers including bold, italic, underlined, and even obfuscated if you really want it, are available
+* MySQL support - keep your colours the same across all of your servers.
 * Supports setting colours from console - easy to include as a donor purchase reward
 * Complete set of permissions allowing for fine control over player access to colours
 * Custom colour system to make it easier to create and save your favourite hex, rainbow, or gradient colours
