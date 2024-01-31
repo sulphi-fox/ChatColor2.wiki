@@ -10,6 +10,16 @@ On this page, you can find details about the main configuration file and what ea
 | stats | This determines whether server statistics are sent to bStats. This doesn't affect your server and all statistics are anonymous. | `true` or `false` |
 | default | The server's current default colour can be found here, along with a code. It is recommended that you do not change this manually as it can cause undesired side effects, namely resetting everyone's colour to the default colour. You can change this in-game (see [insert command link here]). | N/A (Change from in-game) |
 
+## Database Settings
+| Key | Description | Values |
+|---|---|---|
+| storage.type | The type of storage to use for player data. | `yaml` or `sql` |
+| database.address | The IP address or resolvable host name your database is running on. Defaults to `localhost`. | Any valid IP address or host name |
+| database.port | The port your database is open to. Defaults to `3306`. | Any valid port number |
+| database.name | The name of the database you want the plugin to use. If it doesn't exist, the plugin will try to create a new database with the given name. | Database name, whether it exists or not |
+| database.user | The username to log in to the database with. | Valid username |
+| database.password | The password for the user to log in with. | Valid password |
+
 ## Plugin Settings
 
 | Key | Description | Values |
