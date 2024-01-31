@@ -36,5 +36,16 @@ There are quite a few permissions in CC2, but the ones that you'll most commonly
 
 In recent versions of the plugin, I've set up the permissions properly so when using a plugin like LuckPerms, you can easily see the available permissions from the web editor or by autocompleting in commands.
 
+# Configuring the Plugin
+Most aspects of ChatColor can be configured in the config files. These can be found in the `ChatColor2` folder in your `plugins` directory on your server. Here is a quick table briefly explaining what each file is for:
+
+| File | Use |
+|---|---|
+| config.yml | Plugin settings and database configuration. |
+| messages.yml | You can configure almost all the messages used in ChatColor here. |
+| gui.yml | Here you can customise the GUI, including pages, item metadata, and custom colours. |
+| custom-colors.yml | You can add and remove custom colours in this config. |
+| groups.yml | You can add and remove ChatColor group configurations here. |
+
 # Colour Strings
 Colour Strings are how colours are represented in text format in ChatColor. Please see the **[Colour Strings](https://github.com/MCSulphate/ChatColor2/wiki/Custom-Colours)** wiki page for more information on what these are and how to write and use them.
