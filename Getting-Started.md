@@ -31,3 +31,5 @@ There are quite a few permissions in CC2, but the ones that you'll most commonly
 | chatcolor.color.\<colour\> | Each of these permissions grants access to a specific colour. Examples: `chatcolor.color.a` and `chatcolor.color.8`. |
 | chatcolor.modifier.\<modifier\> | Like the colour one, except for modifiers (bold, italic, etc.). Examples: `chatcolor.modifier.l` and `chatcolor.modifier.o`. |
 | chatcolor.custom.\<name\> | This allows a player access to the given custom colour. Examples: `chatcolor.custom.bright-rainbow` and `chatcolor.custom.blue-rainbow`. |
+
+In recent versions of the plugin, I've set up the permissions properly so when using a plugin like LuckPerms, you can easily see the available permissions from the web editor or by autocompleting in commands.
