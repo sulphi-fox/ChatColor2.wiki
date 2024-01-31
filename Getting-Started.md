@@ -9,6 +9,8 @@ To install and use this plugin, simply download the JAR file from either Spigot 
 ## SQL Storage Setup
 If you would like to connect to a MySQL database to save player data, you can do this through `config.yml`. Simply set the `storage.type` value to `sql` and then update your database settings below. For a description of each setting, please see the [Plugin Settings](https://github.com/MCSulphate/ChatColor2/wiki/Plugin-Settings) wiki page.
 
+**Please note that plugin configuration files are not stored in MySQL or shared across servers - you will need to update any settings on each server. This includes custom colours. These may be supported in a future release if there is a demand for it.**
+
 # Basic Command Usage
 
 The simplest way to use the plugin is to change your colour with the command `/chatcolor <color>`, or by using `/chatcolor gui` to open the colour selection GUI.
