@@ -22,6 +22,6 @@ The five types of colours in ChatColor are as follows:
 Using the information above about colours, you can write Colour Strings by combining exactly **one** colour with the `&` symbol, and then any number of modifiers all with a `&` symbol before them, with no spaces.
 
 **Examples**<br>
-`&a&l&n` - Bright green, bold, and underlined
-`&#00ff00&l` - Green and bold (hex version)
+`&a&l&n` - Bright green, bold, and underlined<br>
+`&#00ff00&l` - Green and bold (hex version)<br>
 `&u[a,b,c,d]` - A rainbow of bright green, aqua, bright red, and magenta.
