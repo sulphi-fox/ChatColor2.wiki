@@ -17,7 +17,7 @@ The simplest way to use the plugin is to change your colour with the command `/c
 
 Basic colours you can use can be found [here](https://htmlcolorcodes.com/minecraft-color-codes/) (just the number or letter will do, i.e. `4` or `c`). You can also use hex colours in the format `#RRGGBB` - to find one you like, you can use a colour picker online, like [this one](https://htmlcolorcodes.com/color-picker).
 
-There are also a few custom colours that come with the plugin (you can also create your own - see `custom-colors.yml`!). To view a list of available custom colours, run `/chatcolor custom list`. You can then select one of these colours with `/chatcolor %custom-colour-name`.
+There are also a few custom colours that come with the plugin (you can also create your own - see `custom-colors.yml`!). To view a list of available custom colours, run `/chatcolor custom list`. You can then select one of these colours with `/chatcolor %custom-colour-name`. Please see **[Custom Colours](https://github.com/MCSulphate/ChatColor2/wiki/Custom-Colours)** for more details on how to use them.
 
 If at any point you want to return to the default colour, you can use `/chatcolor default`.
 
@@ -35,3 +35,6 @@ There are quite a few permissions in CC2, but the ones that you'll most commonly
 | chatcolor.custom.\<name\> | This allows a player access to the given custom colour. Examples: `chatcolor.custom.bright-rainbow` and `chatcolor.custom.blue-rainbow`. |
 
 In recent versions of the plugin, I've set up the permissions properly so when using a plugin like LuckPerms, you can easily see the available permissions from the web editor or by autocompleting in commands.
+
+# Colour Strings
+Colour Strings are how colours are represented in text format in ChatColor. Please see the **[Colour Strings](https://github.com/MCSulphate/ChatColor2/wiki/Custom-Colours)** wiki page for more information on what these are and how to write and use them.
