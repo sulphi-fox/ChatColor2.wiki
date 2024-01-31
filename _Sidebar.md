@@ -3,6 +3,7 @@
 ## Overview
 **[Home](https://github.com/MCSulphate/ChatColor2/wiki)**<br>
 **[Getting Started](https://github.com/MCSulphate/ChatColor2/wiki/Getting-Started)**
+**[Colour Strings](https://github.com/MCSulphate/ChatColor2/wiki/Colour-Strings)**
 
 ## Plugin Configuration
 **[Plugin Settings](https://github.com/MCSulphate/ChatColor2/wiki/Plugin-Settings)**
