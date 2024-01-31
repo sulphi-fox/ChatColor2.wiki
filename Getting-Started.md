@@ -7,7 +7,7 @@ To install and use this plugin, simply download the JAR file from either Spigot 
 **Note:** It is recommended that you use a permissions plugin, like LuckPerms, to manage player access to the plugin. If you don't want to do this, only server operators will be able to use the plugin.
 
 ## SQL Storage Setup
-If you would like to connect to a MySQL database to save player data, you can do this through `config.yml`. Simply set the `storage.type` value to `sql` and then update your database settings below. For a description of each setting, please see the Plugin Settings wiki page.
+If you would like to connect to a MySQL database to save player data, you can do this through `config.yml`. Simply set the `storage.type` value to `sql` and then update your database settings below. For a description of each setting, please see the [Plugin Settings](https://github.com/MCSulphate/ChatColor2/wiki/Plugin-Settings) wiki page.
 
 # Basic Command Usage
 
