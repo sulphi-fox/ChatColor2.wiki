@@ -16,6 +16,8 @@ The easiest way to use custom colours is through commands:
 
 To add or remove custom colours, you need the `chatcolor.admin` permission.
 
+For more information on valid colour strings, see the [Colour Strings](https://github.com/MCSulphate/ChatColor2/wiki/Colour-Strings) page!
+
 ## Selecting a Custom Colour
 `/chatcolor %colour-name`
 
