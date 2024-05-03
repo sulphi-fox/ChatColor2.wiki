@@ -1,1 +1,1 @@
-Have a problem you can't figure out? Join the [Discord Server](https://discord.com/hNBtt9cDk4).
+Have a question, or a problem you can't figure out? Join the [Discord Server](https://discord.com/hNBtt9cDk4).
