@@ -10,3 +10,4 @@
 
 ## Plugin Features
 **[Custom Colours](https://github.com/MCSulphate/ChatColor2/wiki/Custom-Colours)**
+**[Group Colours](https://github.com/MCSulphate/ChatColor2/wiki/Group-Colours)**
