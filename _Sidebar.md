@@ -9,5 +9,5 @@
 **[Plugin Settings](https://github.com/MCSulphate/ChatColor2/wiki/Plugin-Settings)**
 
 ## Plugin Features
-**[Custom Colours](https://github.com/MCSulphate/ChatColor2/wiki/Custom-Colours)**
+**[Custom Colours](https://github.com/MCSulphate/ChatColor2/wiki/Custom-Colours)**<br>
 **[Group Colours](https://github.com/MCSulphate/ChatColor2/wiki/Group-Colours)**
