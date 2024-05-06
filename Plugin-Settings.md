@@ -14,6 +14,7 @@ On this page, you can find details about the main configuration file and what ea
 | Key | Description | Values |
 |---|---|---|
 | storage.type | The type of storage to use for player data. | `yaml` or `sql` |
+| database.type | The type of database to connect to. | `mysql` or `mariadb` |
 | database.address | The IP address or resolvable host name your database is running on. Defaults to `localhost`. | Any valid IP address or host name |
 | database.port | The port your database is open to. Defaults to `3306`. | Any valid port number |
 | database.name | The name of the database you want the plugin to use. If it doesn't exist, the plugin will try to create a new database with the given name. | Database name, whether it exists or not |
