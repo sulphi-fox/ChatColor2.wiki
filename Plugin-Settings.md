@@ -37,3 +37,5 @@ On this page, you can find details about the main configuration file and what ea
 | force-group-colors | If enabled, players will be forced to use their group chat colour, if they have been set one. In other words, they will not be able to change their chat colour, at all, if this is enabled and they are in a CC2 group. Use this if you want group-specific chat colours. | `true` or `false` |
 | default-color-enabled | If enabled, then the current default color will be active (new players will be set to the default color). Otherwise, any new players will not have any colour set. The default colour can be changed from in-game (please see [insert page link]). | `true` or `false` |
 | command-opens-gui | If enabled, `/chatcolor` will open the GUI instead of displaying your current colour. | `true` or `false` |
+| ignore-symbol-prefixes | If enabled, any messages starting with symbols will not be coloured. | `true` or `false` |
+| remove-inaccessible-colors | If enabled, players will have colours/modifiers removed if they do not have permission for them. | `true` or `false` |
