@@ -1,5 +1,5 @@
 # Plugin Settings (`config.yml`)
-On this page, you can find details about the main configuration file and what each setting does, along with the possible values for each setting.
+On this page, you can find details about the main configuration file and what each setting does, along with the possible values for each setting. The default config.yml file can be found [here](https://github.com/MCSulphate/ChatColor2/blob/master/src/main/resources/config.yml). Make sure your YAML file is formatted properly by running it through [this](https://www.yamllint.com/) site.
 
 ***
 
@@ -9,6 +9,7 @@ On this page, you can find details about the main configuration file and what ea
 | version | This is the current version of the plugin. It should not be manually changed and will update on each new version that is installed. | N/A (Current version) |
 | stats | This determines whether server statistics are sent to bStats. This doesn't affect your server and all statistics are anonymous. | `true` or `false` |
 | default | The server's current default colour can be found here, along with a code. It is recommended that you do not change this manually as it can cause undesired side effects, namely resetting everyone's colour to the default colour. You can change this in-game (see [insert command link here]). | N/A (Change from in-game) |
+| placeholders | Placeholders define parts of a message that won't be colored. For example, with the [item] placeholder, in "Look at my [item]," the text "Look at my" will be colored, while "[item]" stays white. Similarly, with the word "gold," in "I found gold," "I found" would be colored, but "gold" remains unchanged. This ensures compatibility with other plugins that replace placeholders. | List your placeholders under the `placeholders:` section like this: `- '[item]'`. Each placeholder should start with a dash (-) and a space on a new line. |
 
 ## Database Settings
 | Key | Description | Values |
